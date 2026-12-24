@@ -13,7 +13,7 @@ website:
     right:
       #- about.qmd
       - icon: substack
-        href: https://sudomasochist.substack.com/
+        href: https://quantrariandev.substack.com/
         target: _blank
       - icon: reddit
         href: https://www.reddit.com/user/sudo_masochist/
